@@ -6,7 +6,7 @@ import path from "node:path";
 const LETTER = `Hey,
 I know you keep replaying that click, as if you could reach back through the screen and stop your hand. My first crypto loss had me doing that over cold toast the next morning. It hurt to lose the money; it hurt more to think I'd been a fool.
 
-What I wish I'd learned sooner: wanting the money back isn't a reason to make the next trade. That feeling can make any promise sound convincing. You get to wait until you have a reason that would make sense even without this loss.
+What I wish I'd learned sooner: wanting the money back isn't a reason to make the next trade. That feeling can make any promise sound convincing. For today, instead of trading, write down what you would tell a friend who made that same click.
 
 I can't make the missing money small. But you can be sore about this and still trust yourself to learn.
 

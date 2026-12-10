@@ -7,7 +7,7 @@
 > Hey,
 > I know you keep replaying that click, as if you could reach back through the screen and stop your hand. My first crypto loss had me doing that over cold toast the next morning. It hurt to lose the money; it hurt more to think I'd been a fool.
 >
-> What I wish I'd learned sooner: wanting the money back isn't a reason to make the next trade. That feeling can make any promise sound convincing. You get to wait until you have a reason that would make sense even without this loss.
+> What I wish I'd learned sooner: wanting the money back isn't a reason to make the next trade. That feeling can make any promise sound convincing. For today, instead of trading, write down what you would tell a friend who made that same click.
 >
 > I can't make the missing money small. But you can be sore about this and still trust yourself to learn.
 >
@@ -19,4 +19,4 @@ One lesson: wanting lost money back is not a reason for the next trade. Cold toa
 
 ## How it works
 
-Run `node main.ts` on Node 22.18+ (earlier Node 22 versions need `--experimental-strip-types`). It writes the 618-character letter as UTF-8 to `/output/entry.txt`, or `$MAKEFUN_OUTPUT_DIR/entry.txt`, without a trailing newline. Validation enforces the 1–700 character gate and rejects whitespace-only text, surrounding whitespace, and control characters other than newlines. No dependencies or network access.
+Run `node main.ts` on Node 22.18+ (earlier Node 22 versions need `--experimental-strip-types`). It writes the 629-character letter as UTF-8 to `/output/entry.txt`, or `$MAKEFUN_OUTPUT_DIR/entry.txt`, without a trailing newline. Validation enforces the 1–700 character gate and rejects whitespace-only text, surrounding whitespace, and control characters other than newlines. No dependencies or network access.
